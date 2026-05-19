@@ -1,0 +1,34 @@
+{
+  "name": "100hires",
+  "version": "1.0.0",
+  "description": "Official 100Hires ATS plugin — manage candidates, jobs, applications, interviews, and messages from your AI editor. 131 MCP tools, OAuth auth, no API key setup.",
+  "author": {
+    "name": "100Hires",
+    "email": "support@100hires.com",
+    "url": "https://100hires.com"
+  },
+  "homepage": "https://100hires.com/mcp",
+  "repository": "https://github.com/100Hires/cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "100hires",
+    "ats",
+    "recruiting",
+    "hiring",
+    "hr",
+    "candidates",
+    "jobs",
+    "talent",
+    "mcp"
+  ],
+  "mcpServers": {
+    "100hires": {
+      "type": "http",
+      "url": "https://mcp.100hires.com/mcp",
+      "headers": {
+        "X-Source-Name": "claude-code-plugin",
+        "X-Source-Version": "1.0.0"
+      }
+    }
+  }
+}

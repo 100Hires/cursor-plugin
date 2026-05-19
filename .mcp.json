@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "100hires": {
+      "type": "http",
+      "url": "https://mcp.100hires.com/mcp",
+      "headers": {
+        "X-Source-Name": "cursor-plugin",
+        "X-Source-Version": "1.0.0"
+      }
+    }
+  }
+}
